@@ -1,18 +1,33 @@
+# Indice
+* [Revisión previa](#Revisión-previa)
+  * [Puntos positivos y negativos de trabajos previos](#Grupo-1:-Boliches-Nocturnos)
+  * [Ranking](#Ranking)
+* [Justificación de proyecto](#Justificación-de-proyecto)
+* [Análisis competitivo](#Análisis-competitivo) 
+  * [Alternativas Online](#Alternativas-Online)
+  * [Alternativas Offline](#Alternativas-Offline)
+* [Identificación de usuarios](#Identificación-de-usuarios)
+  * [Usuarios](#Usuarios)
+  * [Perfiles de usuarios](#Perfiles-de-usuarios)
+  * [Escenarios de uso](#Escenarios-de-uso)
+
+
+
 # Revisión previa: 
-#### Grupo 1: Boliches Nocturnos
+### **Grupo 1: Boliches Nocturnos**
 * Puntos positivos
   * La página principal brinda la posibilidad de reproducir música y mirar los boliches con sus respectivos lugares.
   * Sentido de colaboración. Los usuarios pueden indicar si les gustó o no la experiencia en el boliche.
 * Puntos negativos
   * Registrarse y loguearse en la aplicación tiene excepciones no controladas que imposibilitan o dificultan el ingreso a la app demasiado para un usuario común, además al volver a la pagina principal te desloguea. 
 
-#### Grupo 2: App para servicios de bellezas
+### **Grupo 2: App para servicios de bellezas**
 * Puntos positivos
   * Le brinda al usuario la posibilidad de filtrar por las palabras claves utilizando el buscador.
 * Puntos negativos:
   * No podemos logearnos ya que visualizamos errores continuamente.
 
-#### Grupo 3: Oferta y demanda de trabajo
+### **Grupo 3: Oferta y demanda de trabajo**
 * Puntos positivos:
   * El login funcionó correctamente
   * Brinda una sección de lo que se trata la página.
@@ -21,14 +36,14 @@
 * Puntos negativos
   * Al publicar un aviso, la selección de rubro es limitada y no se puede expandir.
 
-#### Grupo 4: Menú y toma de pedidos en restaurantes
+### **Grupo 4: Menú y toma de pedidos en restaurantes**
 * Puntos positivos
   * Le brinda al usuario la posibilidad de filtrar por las palabras claves utilizando el buscador.
 * Puntos negativos:
   * No podemos logearnos ya que visualizamos errores continuamente.
   * Si bien se visualizó la posibilidad de filtrar por las palabras claves, al buscar no se posiciona sobre los resultados, da la sensación de que no está filtrando nada pero hay que scrollear.
 
-#### Grupo 5: App para cines 
+### **Grupo 5: App para cines** 
 * Puntos positivos
     * Si bien no es posible registrarse, gran parte de la aplicación sigue siendo util.
     * Al registrarse se visualiza las restricciones de la contraseña antes de ingresarla.
@@ -36,7 +51,7 @@
     * No podemos registrarnos.
     * Interfaz poco agradable e intuitiva. Las imágenes no se cargan. 
     * No tiene sección de contacto en caso que sea un cine que quiere publicar los estrenos en la página. 
-#### Grupo 6: Aula virtual
+### **Grupo 6: Aula virtual**
 * Puntos positivos
     * Permite registrarse correctamente
     * Permite crear  clases
@@ -44,7 +59,7 @@
 * Puntos negativos
     * No pudimos acceder al contenido de las clases ya creadas como alumnos, de todas formas no sabemos si esta funcionalidad era parte del scope del proyecto. 
 
-#### Grupo 7: Pedidos y deliverys de alimentos
+### **Grupo 7: Pedidos y deliverys de alimentos**
 * Puntos positivos
     * Al registrarse se visualiza el formato de la contraseña antes de ingresarla.
     * El primer pantallazo da un buen feeling
@@ -52,10 +67,12 @@
     * No podemos logearnos ya que visualizamos errores continuamente.
     * El buscador no funciona.
 
-#### Grupo 8: Alquiles de “cosas” (No de inmuebles)
+### **Grupo 8: Alquiles de “cosas”** (No de inmuebles)
 * Puntos negativos:
     * No se pudo acceder al aplicativo.
 
+
+## Ranking
 | Posicion      | Proyecto      
 | ------------- |-------------
 | 1             | 6 - Aula virtual
@@ -69,7 +86,7 @@
 
 
 
-# Justificación  proyecto 
+# Justificación de proyecto 
 
 La aplicación surge como idea para brindar a los usuarios un lugar en el cual buscar ayuda sobre diferentes temas y tener un feedback más instantáneo que los clásicos foros, o simplemente buscar un lugar en el cual puedan tener debates o charlas con gente que no conozcan pero sin los inconvenientes de brindar demasiada información personal como whatsapp.
 
@@ -153,6 +170,7 @@ Otra funcionalidad de la aplicación, será la de votar usuarios con los cuales 
   * Podría pasar que la persona quiera opinar o participar pero no necesariamente en ese momento.  No quiera, no pueda o simplemente en ese momento no tenga acceso y no tendrían la posibilidad de consultarlo en cualquier momento.
 
 # Identificación de usuarios
+## Usuarios:
 * Usuarios partícipes fuera de una sala de chat
   * **Usuario no registrado:** Los usuarios no registrados pueden acceder a la página principal, buscar salas de chat e ingresar a las mismas pero no podrán participar activamente en la sala de chat en cuestión.
   * **Usuario registrado:** Los usuarios registrados, además de contar con la funcionalidad de Usuarios no registrados, poseen la posibilidad de crear salas de chat hasta un límite de 3. También capaz de acceder a chats y participar de manera activa. 
