@@ -43,6 +43,11 @@
   * No podemos logearnos ya que visualizamos errores continuamente.
   * Si bien se visualizó la posibilidad de filtrar por las palabras claves, al buscar no se posiciona sobre los resultados, da la sensación de que no está filtrando nada pero hay que scrollear.
 
+* **UPDATE GRUPO 4 - 03/08/2020**
+  * Los errores que daba el registro de usuarios y el login fueron solucionados.
+  * Brinda la posibilidad de reservar en los locales.
+  * Las denuncias de comentarios pueden diferenciarse por categoría,
+
 ### **Grupo 5: App para cines** 
 * Puntos positivos
     * Si bien no es posible registrarse, gran parte de la aplicación sigue siendo util.
