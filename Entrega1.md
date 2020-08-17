@@ -126,9 +126,9 @@ Otra funcionalidad de la aplicación, será la de votar usuarios con los cuales 
   * Permite contar con estadísticas en la comunidad.
   * Uso masivo, gran cantidad de usuarios utilizan la aplicación.
 * Desventajas:
-  * Para pertenecer a un grupo necesariamente hay que estar registrado.
-  * Para acceder a un grupo es necesaria que se acepte una solicitud. Desde nuestra web, podría ingresar a una sala pública sin necesidad de que un usuario previamente acepte la solicitud.
-  * No se respetan las normas y puede haber excesivo SPAM. 
+  * Para pertenecer a un grupo necesariamente hay que estar registrado. Desde nuestra web, usuarios no registrados podrán ver el contenido de la sala de chat mientras sea pública.
+  * Para acceder a un grupo es necesario que se acepte una solicitud. Desde nuestra web, podría ingresar a una sala pública sin necesidad de que un usuario previamente acepte la solicitud.
+  * No se respetan las normas y puede haber excesivo SPAM. Desde nuestra WEB, el creador de la sala se visualizara dentro de la comunidad, esto implica que el creador tenga una sala con spam y comentarios fueras de la norma irían contra su reputación. Además contara con la capacidad de denunciar mensajes, tanto el administrador como el moderador.
 ### **Reddit**
 * Ventajas:
   * Los usuarios cuentan con niveles. Desde nuestra web, vamos a permitir que los usuarios sumen seguidores, brindandole beneficios como por ejemplo aparecer en la parte superior de busquedas.
@@ -136,7 +136,7 @@ Otra funcionalidad de la aplicación, será la de votar usuarios con los cuales 
   * Permite denunciar a los usuarios por spam o algún tipo de incidencia.
 * Desventajas:
   * Tiene un uso intuitivo a la hora de realizar post, pero para chats no se encontro rapidamente la funcionalidad, además permite agregar personas especificas a la sala.
-  * No permite crear salas de chats.
+  * Intentamos crear una sala y usarla y no hubo forma de lograrlo.
   * No se visualizo la posibilidad de administrar las salas. 
 ### **Whatsapp**
 * Ventajas:
