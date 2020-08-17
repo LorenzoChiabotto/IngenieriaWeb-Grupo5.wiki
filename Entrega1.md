@@ -1,6 +1,6 @@
 # Indice
 * [Revisión previa](#Revisión-previa)
-  * [Puntos positivos y negativos de trabajos previos](#Grupo-1-Boliches-Nocturnos)
+  * [Puntos positivos y negativos de trabajos previos](#Grupo-1:-Boliches-Nocturnos)
   * [Ranking](#Ranking)
 * [Justificación de proyecto](#Justificación-de-proyecto)
 * [Análisis competitivo](#Análisis-competitivo) 
@@ -121,7 +121,23 @@ Otra funcionalidad de la aplicación, será la de votar usuarios con los cuales 
   * Si bien permite unirnos a diferentes comunidades, no existe la posibilidad de buscarlos de forma cómoda.
   * Si bien la versión web se encuentra disponible, la misma está limitada. Y la aplicación no está disponible para todas las plataformas (Ej Linux).
   * No cuenta con una interfaz gráfica intuitiva. 
-
+### **Facebook**
+* Ventajas:
+  * Permite contar con estadísticas en la comunidad.
+  * Uso masivo, gran cantidad de usuarios utilizan la aplicación.
+* Desventajas:
+  * Para pertenecer a un grupo necesariamente hay que estar registrado.
+  * Para acceder a un grupo es necesaria que se acepte una solicitud. Desde nuestra web, podría ingresar a una sala pública sin necesidad de que un usuario previamente acepte la solicitud.
+  * No se respetan las normas y puede haber excesivo SPAM. 
+### **Reddit**
+* Ventajas:
+  * Los usuarios cuentan con niveles. Desde nuestra web, vamos a permitir que los usuarios sumen seguidores, brindandole beneficios como por ejemplo aparecer en la parte superior de busquedas.
+  * Permite seguir a comunidades de diferentes temas.
+  * Permite denunciar a los usuarios por spam o algún tipo de incidencia.
+* Desventajas:
+  * Tiene un uso intuitivo a la hora de realizar post, pero para chats no se encontro rapidamente la funcionalidad, además permite agregar personas especificas a la sala.
+  * No permite crear salas de chats.
+  * No se visualizo la posibilidad de administrar las salas. 
 ### **Whatsapp**
 * Ventajas:
   * Es una aplicación ya consolidada, que además brinda confianza al usuario promedio.
@@ -132,27 +148,43 @@ Otra funcionalidad de la aplicación, será la de votar usuarios con los cuales 
   * La funcionalidad principal de Wpp no es la del grupo.
   * No permite ingresar a grupos por categorías específicas. Si bien se podría proporcionar un link para unirse a un grupo debería conocer previamente la categoría.
 
-### **Páginas de chat** (Ej. chateagratis)
+### **Páginas de chat - Chateagratis** 
 * Ventajas:
   * Visualizaciones de las categorías principales 
   * Uso intuitivo
   * Comunicación entre los usuarios rápida. 
 * Desventajas:
-  * Genera desconfianza por la falta de control entre las salas.
+  * Genera desconfianza por la falta de control entre las salas: No cuenta con un control de SPAM, ni permite a los usuarios denunciarlos. Desde nuestra web solucionaríamos este conflicto ya que los usuarios serán capaces de denunciar tanto salas como mensajes, además el administrador de sala tendrá la posibilidad de limitar la frecuencia de mensajes y contara con moderadores para que administren el chat de ser necesario.
   * No presenta la posibilidad a los usuarios de bloquear salas o mensajes inapropiados.
   * Las salas creadas son por defecto. No le permite a los usuarios crear salas de un tema específico, además no cuenta con un sistema para suscribirse a las salas de nuestro agrado. 
-
-## Alternativas Offline
-### **Clases de consultas presenciales.**
-
+### **Páginas de chat - BuenChat** 
 * Ventajas:
-  * No requiere conexión a internet. a pesar de que el acceso a Internet está incrementando, aún hay  personas que no disponen de acceso. Y en el caso que cuente con internet, se correrían riesgos de pérdida de conexión.
-  * La disciplina y constancia que se requieren en la formación a distancia es mayor, por lo cual esto sería una ventaja para las clases de consultas presenciales.
-  * Existencia de una estructura pedagógica completa con procesos cognitivos y técnicas de aprendizaje.
+  * Sencilla manera de registración: Simplemente con un nick, una contraseña y un mail ya se puede acceder a las salas.
+  * Permite agregar etiquetas.
+  * Permite ignorar usuarios.
 * Desventajas:
-  * En caso que se resuelvan las dudas de distintos conceptos, puede ocurrir por ejemplo. Que el alumno si bien entiendo los conceptos teóricos en la clase de consulta, luego en la práctica se le presenten nuevas dudas, las cuales necesariamente tendría que volver a planificar otra reunión de consulta, lo cual implica un tiempo de coordinación entre las partes pertinentes que es muy lento en comparación a una consulta vía online .
-  * En las clases presenciales el profesor es la única fuente de consulta mientras que en los entornos virtuales, los participantes pueden enriquecerse a través de diversas fuentes de conocimiento que aumentan el grado de comprendimiento del tema dado.
-  * Limita las posibilidades de estudio a personas con discapacidad física, que vivan en lugares remotas o recursos limitados.
+  * No permite denunciar a los usuarios.
+  * Si o si para acceder al contenido hay que estar registrado. Además las salas ya están predefinidas.
+  * No permite crear salas. 
+### **Páginas de chat - LatinChat** 
+* Ventajas:
+  * Permite ignorar los chats de un usuario específico.
+  * Es gratuito.
+  * Permite agregar etiquetas.
+* Desventajas:
+  * No permite denunciar a los usuarios.
+  * No cuenta con un buscador para buscar salas- categorías rápidamente. Desde nuestra web contemplaremos esto, y brindaremos un buscador para retornar las categorías que el usuario desee.
+  * No permite crear salas. 
+## Alternativas Offline
+### **Grupos de autoayuda.**
+* Ventajas:
+  * No requiere conexión a internet a pesar de que el acceso a Internet está incrementando, aún hay  personas que no disponen de acceso. Y en el caso que cuente con internet, se correrían riesgos de pérdida de conexión.
+  * Mayor feedback entre las personas.
+  * Comunicación con lenguaje oral.
+* Desventajas:
+  * La persona, tal vez por miedos e inseguridad de estar cara a cara con las otras personas no exprese al 100% sus sentimientos.
+  * Las personas no pueden recibir consejos o experiencias similares en horarios fuera de los establecidos, desde nuestra web podrán ingresar en cualquier momento que deseen y compartir sus experiencias.
+  * Limita las posibilidades de asistir a las personas que vivan en lugares lejanos o con otro impedimento para asistir.
 
 ### **Reuniones con familiares/Amigos.**
 * Ventajas:
@@ -251,5 +283,4 @@ El usuario administrador que creó la sala decide que el tema que se está trata
 
 #### 4 - Escenario de uso principal. Usuario registrado crea una sala privada.
 Un usuario registrado decide crear una sala privada para hablar únicamente con un grupo específico de usuarios (también registrados), estas salas no aparecen en el listado de la página principal y a la hora de crearla deberá indicar una contraseña.
-
 
