@@ -136,7 +136,7 @@ Otra funcionalidad de la aplicación, será la de votar usuarios con los cuales 
   * Permite denunciar a los usuarios por spam o algún tipo de incidencia.
 * Desventajas:
   * Tiene un uso intuitivo a la hora de realizar post, pero para chats no se encontro rapidamente la funcionalidad, además permite agregar personas especificas a la sala.
-  * Intentamos crear una sala y usarla y no hubo forma de lograrlo.
+  * Intentamos crear una sala pública pero solo nos permitía con usuarios predefinidos y no con un grupo general. 
   * No se visualizo la posibilidad de administrar las salas. 
 ### **Whatsapp**
 * Ventajas:
