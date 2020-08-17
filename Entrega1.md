@@ -1,6 +1,6 @@
 # Indice
 * [Revisión previa](#Revisión-previa)
-  * [Puntos positivos y negativos de trabajos previos](#Grupo-1:-Boliches-Nocturnos)
+  * [Puntos positivos y negativos de trabajos previos](#Grupo-1-Boliches-Nocturnos)
   * [Ranking](#Ranking)
 * [Justificación de proyecto](#Justificación-de-proyecto)
 * [Análisis competitivo](#Análisis-competitivo) 
