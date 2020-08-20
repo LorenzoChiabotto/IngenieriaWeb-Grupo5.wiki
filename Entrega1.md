@@ -125,6 +125,7 @@ Otra funcionalidad de la aplicación, será la de votar usuarios con los cuales 
 * Ventajas:
   * Permite contar con estadísticas en la comunidad.
   * Uso masivo, gran cantidad de usuarios utilizan la aplicación.
+  * Facebook cuenta con una gran variedad de temas en los distintos grupos. Desde nuestra web de salas, vamos a solventar este tema permitiéndole al usuario crear salas del tema que requiera, además tendrá un buscador de salas para filtrar por la deseada.
 * Desventajas:
   * Para pertenecer a un grupo necesariamente hay que estar registrado. Desde nuestra web, usuarios no registrados podrán ver el contenido de la sala de chat mientras sea pública.
   * Para acceder a un grupo es necesario que se acepte una solicitud. Desde nuestra web, podría ingresar a una sala pública sin necesidad de que un usuario previamente acepte la solicitud.
