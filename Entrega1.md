@@ -177,6 +177,16 @@ Otra funcionalidad de la aplicación, será la de votar usuarios con los cuales 
   * No cuenta con un buscador para buscar salas- categorías rápidamente. Desde nuestra web contemplaremos esto, y brindaremos un buscador para retornar las categorías que el usuario desee.
   * No permite crear salas. 
 ## Alternativas Offline
+### **Grupos de interés(Clubes de lectura, etc)**
+* Ventajas:
+  * Poder confiar más en los conocimientos de los integrantes del grupo ya que lo estas conociendo de manera personal.
+  * Mayor feedback entre las personas.
+  * El contacto con los integrantes es más personal.
+* Desventajas:
+  * Limita las posibilidades de asistir a las personas que vivan en lugares lejanos o con otro impedimento para asistir.
+  * Por lo general no es fácil dar con estos grupos, salvo que conozcas a las personas indicadas.
+  * Generalmente son grupos reservados.
+  * Quedan limitados a los temas que se toquen en esos círculos. 
 ### **Grupos de autoayuda.**
 * Ventajas:
   * No requiere conexión a internet a pesar de que el acceso a Internet está incrementando, aún hay  personas que no disponen de acceso. Y en el caso que cuente con internet, se correrían riesgos de pérdida de conexión.
