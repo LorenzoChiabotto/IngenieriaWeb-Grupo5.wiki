@@ -7,5 +7,3 @@
 # Información extra:
   * Link Heroku: https://webchat-ucse.herokuapp.com/
   * Link Admin: https://webchat-ucse.herokuapp.com/admin
-  * Usuario admin: admin
-  * Password: admin
